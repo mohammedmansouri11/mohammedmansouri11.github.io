@@ -1,0 +1,24 @@
+---
+pagetitle: "Research Survey"
+---
+
+```{=html}
+<div class="card-box survey-card" id="active-study">
+
+<span class="pill-active">● Active Study · Recruiting Participants</span>
+
+<h1 class="survey-title" lang="ar" dir="rtl">دعوة للمساهمة في دراسة أكاديمية</h1>
+<h1 class="survey-title" lang="fr" dir="ltr">Invitation à contribuer à une étude académique</h1>
+
+<p lang="ar" dir="rtl">تتناول هذه الدراسة «تجارب الحياة والعمل في سياقات مختلفة». المساهمة طوعية ومجهولة الهوية، ولا تستغرق أكثر من 10 دقائق. مساهمتكم تدعم البحث العلمي وتُسهم في فهم أعمق لتجارب الناس في الحياة والعمل.</p>
+<p lang="fr" dir="ltr">Cette étude porte sur les « expériences de vie et de travail dans différents contextes ». La contribution est volontaire et anonyme, et ne prend pas plus de 10 minutes. Votre contribution soutient la recherche scientifique et aide à mieux comprendre les expériences de vie et de travail.</p>
+
+<p class="cta-label">اختر لغة الاستبيان · Choisissez la langue du questionnaire</p>
+<div class="cta-row">
+<a class="cta cta-ar" href="https://tally.so/r/NqWb4B" target="_blank" rel="noopener noreferrer" lang="ar" dir="rtl">النسخة العربية</a>
+<a class="cta cta-fr" href="https://tally.so/r/ladJNk" target="_blank" rel="noopener noreferrer" lang="fr">Version française</a>
+</div>
+
+</div>
+
+```

@@ -1,0 +1,35 @@
+---
+pagetitle: "Publications"
+---
+
+::: {.page-wrap}
+
+# Publications
+
+## Meaningful Work, Calling & Psychology of Working {#meaningful-work}
+
+**Mansouri, M.**, Zarbo, R., Lorenz, T., Zammitti, A., & Magnano, P. (2026). Measuring meaningful work in the Arabic context: A validation and network analysis of the Work and Meaning Inventory. *Applied Research in Quality of Life*. <https://doi.org/10.1007/s11482-026-10621-7>
+
+## Career Development & Adaptability {#career}
+
+**Mansouri, M.**, Russo, A., Zammitti, A., & Al-Dossary, S. A. (2025). Validation of the Arabic Career Adaptability Scale (CAAS) in Algeria: Cultural adaptation and measurement invariance. *International Journal for Educational and Vocational Guidance*, 1–20. <https://doi.org/10.1007/s10775-025-09765-z>
+
+## Well-Being & Quality of Life {#well-being}
+
+**Mansouri, M.**, Zammitti, A., Russo, A., & Magnano, P. (2026). Measuring life satisfaction across adulthood in Algeria: Psychometric validation and advanced analysis of the Satisfaction with Life Scale. *International Journal of Applied Positive Psychology, 11*, Article 75. <https://doi.org/10.1007/s41042-026-00335-4>
+
+**Mansouri, M.**, Zammitti, A., Russo, A., Valls-Figuera, R. G., & Magnano, P. (2025). Cross-cultural validation of the 9-item Temporal Satisfaction With Life Scale (TSWLS) among Algerian and Spanish emerging adults. *Psychological Studies*, 1–7. <https://doi.org/10.1007/s12646-025-00860-3>
+
+**Mansouri, M.** (2025). Subjective happiness, life satisfaction, and psychological flourishing in Algeria: A cross-sectional study. *International Journal of Applied Positive Psychology, 10*(3), 1–13. <https://doi.org/10.1007/s41042-025-00250-0>
+
+**Mansouri, M.** (2025). Psychometric validation and measurement invariance of the Flourishing Scale (FS) in the Algerian context. *Measurement Instruments for the Social Sciences, 7*, 1–14. <https://doi.org/10.5964/miss.15497>
+
+## Psychological Resources {#resources}
+
+**Mansouri, M.**, & Lorenz, T. (2026). It takes a community to hope: Development and validation of the HOPE-4 scale in an Arab-Islamic context. *Frontiers in Psychology, 17*, Article 1798552. <https://doi.org/10.3389/fpsyg.2026.1798552>
+
+**Mansouri, M.**, & Lorenz, T. (2025). Adaptation and validation of the Arabic version of the Revised Compound Psychological Capital Scale (CPC-12R). *Gruppe. Interaktion. Organisation.* <https://doi.org/10.1007/s11612-025-00814-3>
+
+Russo, A., **Mansouri, M.**, Santisi, G., & Zammitti, A. (2024). Psychological flexibility as a resource for preventing compulsive work and promoting well-being: A JD-R framework study. *International Journal of Organizational Analysis, 33*(12), 18–34. <https://doi.org/10.1108/IJOA-09-2024-4834>
+
+:::

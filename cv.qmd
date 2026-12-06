@@ -1,0 +1,95 @@
+---
+pagetitle: "CV"
+---
+
+```{=html}
+<div class="page-wrap">
+
+<h1>Curriculum Vitae</h1>
+<p class="where">December 2026</p>
+
+<div class="cv-actions">
+<a class="btn-w btn-navy" href="Mohammed_Mansouri_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+<a class="btn-w" href="Mohammed_Mansouri_CV.docx">Download (Word)</a>
+<a class="btn-w" href="#" onclick="window.print(); return false;">Print CV</a>
+</div>
+
+<nav class="cv-nav">
+<a href="#education">Education</a>
+<a href="#appointments">Appointments</a>
+<a href="#publications">Publications</a>
+<a href="#books">Books</a>
+<a href="#conferences">Conferences &amp; Talks</a>
+<a href="#skills">Skills &amp; Methods</a>
+</nav>
+
+<div class="card-box">
+<p><strong>Mohammed Mansouri</strong><br>
+Djillali Liabes University of Sidi Bel Abbès, Algeria<br>
+<a href="mailto:mohammed.mansouri@univ-sba.dz">mohammed.mansouri@univ-sba.dz</a> · ORCID <a href="https://orcid.org/0009-0005-3017-1956" target="_blank" rel="noopener">0009-0005-3017-1956</a></p>
+<p>PhD Candidate and researcher in work and organizational psychology at Djillali Liabes University of Sidi Bel Abbès, Algeria, and assistant lecturer at the University of Oran 2 Mohammed Ben Ahmed. His research focuses on measuring meaningful and decent work and well-being in non-Western contexts and across cultures, particularly in the Arab world and Africa. He develops and validates culturally adapted psychometric tools in Arab contexts, and is committed to open science practices that address the WEIRD bias in well-being and work psychology.</p>
+</div>
+
+<h2 id="appointments">Appointments</h2>
+<div class="card-box">
+<div class="entry"><strong>PhD Candidate, Work and Organizational Psychology</strong> <span class="when">· 2023 – present</span><br><span class="where">Djillali Liabes University of Sidi Bel Abbès, Algeria</span><br>Thesis: Quality of working life, psychological capital, and organizational resilience among university professors. Empirical study across ten universities in western Algeria.</div>
+<div class="entry"><strong>Assistant Lecturer, Work and Organizational Psychology</strong> <span class="when">· 2024 – present</span><br><span class="where">University of Oran 2 Mohammed Ben Ahmed, Oran, Algeria</span><br>Courses: Introduction to Psychology; Introduction to Educational Sciences; Organizational Behavior.</div>
+<div class="entry"><strong>Research stays</strong> <span class="when">· 2024 – 2025</span><br><span class="where">University of Enna Kore, Sicily, Italy</span><br>Three stays focused on cross-cultural research and international academic collaboration.</div>
+</div>
+
+<h2>Current Research Projects</h2>
+<div class="card-box">
+<div class="entry"><strong>Decent Work and Work Volition Among Workers in Algeria: A Psychology of Working Theory Model.</strong> Pre-registered study of Algerian workers, testing the mediation pathways proposed by the Psychology of Working Theory.</div>
+<div class="entry"><strong>Anticipated Decent Work and Career Adaptability Among Students in Algeria: A Psychology of Working Theory Model.</strong> Pre-registered study of Algerian students, examining anticipated decent work, work volition, and career adaptability.</div>
+<div class="entry"><strong>Life and Work Experiences Across Contexts: A Bilingual (Arabic–French) Cross-Sectional Survey.</strong> Ongoing long-term survey of workers, students, and job seekers. <a href="research-survey.html">Take part</a>.</div>
+</div>
+
+<h2 id="education">Education</h2>
+<div class="card-box">
+<div class="entry"><strong>PhD, Work and Organizational Psychology</strong> <span class="when">· Expected 2026</span><br><span class="where">Djillali Liabes University of Sidi Bel Abbès, Algeria</span></div>
+<div class="entry"><strong>Master’s Degree, Work and Organizational Psychology &amp; Human Resources Management</strong> <span class="when">· 2022</span><br><span class="where">University of Oran 2 Mohammed Ben Ahmed, Oran, Algeria</span></div>
+<div class="entry"><strong>Bachelor’s Degree, Work and Organizational Psychology</strong> <span class="when">· 2020</span><br><span class="where">University of Oran 2 Mohammed Ben Ahmed, Oran, Algeria</span></div>
+</div>
+
+<h2 id="publications">Peer-Reviewed Journal Articles</h2>
+<div class="card-box">
+<p class="ref"><strong>Mansouri, M.</strong>, Zammitti, A., Russo, A., &amp; Magnano, P. (2026). Measuring life satisfaction across adulthood in Algeria: Psychometric validation and advanced analysis of the Satisfaction with Life Scale. <em>International Journal of Applied Positive Psychology, 11</em>, Article 75. <a href="https://doi.org/10.1007/s41042-026-00335-4" target="_blank" rel="noopener">https://doi.org/10.1007/s41042-026-00335-4</a></p>
+<p class="ref"><strong>Mansouri, M.</strong>, Zarbo, R., Lorenz, T., Zammitti, A., &amp; Magnano, P. (2026). Measuring meaningful work in the Arabic context: A validation and network analysis of the Work and Meaning Inventory. <em>Applied Research in Quality of Life.</em> <a href="https://doi.org/10.1007/s11482-026-10621-7" target="_blank" rel="noopener">https://doi.org/10.1007/s11482-026-10621-7</a></p>
+<p class="ref"><strong>Mansouri, M.</strong>, &amp; Lorenz, T. (2026). It takes a community to hope: Development and validation of the HOPE-4 scale in an Arab-Islamic context. <em>Frontiers in Psychology, 17</em>, Article 1798552. <a href="https://doi.org/10.3389/fpsyg.2026.1798552" target="_blank" rel="noopener">https://doi.org/10.3389/fpsyg.2026.1798552</a></p>
+<p class="ref"><strong>Mansouri, M.</strong>, Russo, A., Zammitti, A., &amp; Al-Dossary, S. A. (2025). Validation of the Arabic Career Adaptability Scale (CAAS) in Algeria: Cultural adaptation and measurement invariance. <em>International Journal for Educational and Vocational Guidance</em>, 1–20. <a href="https://doi.org/10.1007/s10775-025-09765-z" target="_blank" rel="noopener">https://doi.org/10.1007/s10775-025-09765-z</a></p>
+<p class="ref"><strong>Mansouri, M.</strong>, Zammitti, A., Russo, A., Valls-Figuera, R. G., &amp; Magnano, P. (2025). Cross-cultural validation of the 9-item Temporal Satisfaction With Life Scale (TSWLS) among Algerian and Spanish emerging adults. <em>Psychological Studies</em>, 1–7. <a href="https://doi.org/10.1007/s12646-025-00860-3" target="_blank" rel="noopener">https://doi.org/10.1007/s12646-025-00860-3</a></p>
+<p class="ref"><strong>Mansouri, M.</strong> (2025). Subjective happiness, life satisfaction, and psychological flourishing in Algeria: A cross-sectional study. <em>International Journal of Applied Positive Psychology, 10</em>(3), 1–13. <a href="https://doi.org/10.1007/s41042-025-00250-0" target="_blank" rel="noopener">https://doi.org/10.1007/s41042-025-00250-0</a></p>
+<p class="ref"><strong>Mansouri, M.</strong>, &amp; Lorenz, T. (2025). Adaptation and validation of the Arabic version of the Revised Compound Psychological Capital Scale (CPC-12R). <em>Gruppe. Interaktion. Organisation.</em> <a href="https://doi.org/10.1007/s11612-025-00814-3" target="_blank" rel="noopener">https://doi.org/10.1007/s11612-025-00814-3</a></p>
+<p class="ref"><strong>Mansouri, M.</strong> (2025). Psychometric validation and measurement invariance of the Flourishing Scale (FS) in the Algerian context. <em>Measurement Instruments for the Social Sciences, 7</em>, 1–14. <a href="https://doi.org/10.5964/miss.15497" target="_blank" rel="noopener">https://doi.org/10.5964/miss.15497</a></p>
+<p class="ref">Russo, A., <strong>Mansouri, M.</strong>, Santisi, G., &amp; Zammitti, A. (2024). Psychological flexibility as a resource for preventing compulsive work and promoting well-being: A JD-R framework study. <em>International Journal of Organizational Analysis, 33</em>(12), 18–34. <a href="https://doi.org/10.1108/IJOA-09-2024-4834" target="_blank" rel="noopener">https://doi.org/10.1108/IJOA-09-2024-4834</a></p>
+</div>
+
+<h2 id="books">Book</h2>
+<div class="card-box">
+<p class="ref"><strong>Mansouri, M.</strong>, &amp; Lorenz, T. (2026). <em>Meaningful Work Across Cultures: A Global Synthesis of Insights and Implications.</em> Springer. ISBN 978-3-032-37286-4. <a href="https://link.springer.com/book/9783032372864" target="_blank" rel="noopener">https://link.springer.com/book/9783032372864</a></p>
+</div>
+
+<h2 id="conferences">Conferences &amp; Talks</h2>
+<div class="card-box">
+<p class="ref"><strong>31st International Congress of Applied Psychology (ICAP 2026), Florence, Italy.</strong></p>
+<p class="ref">Psychological Capital and Career Adaptability as Psychosocial Resources: A Systematic Review of Sustainable Careers and Well-Being in Arab Contexts. <em>Symposium: Reflections, Experiences and Challenges about Sustainable Careers and Decent Work: A Cross-Cultural Comparison.</em></p>
+<p class="ref">Validation of the Career Maximizing Scale in Algeria and Italy: Evidence of Invariance and Relationships with Career Adaptability and Well-Being (with A. Zammitti, R. Guerau Valls Figuera, &amp; A. Russo). <em>Symposium: Positive Psychosocial Resources for Career Counselling and Well-Being.</em></p>
+</div>
+
+<h2 id="skills">Skills &amp; Methods</h2>
+<div class="card-box">
+<div class="entry"><strong>Statistical methods:</strong> confirmatory factor analysis (CFA), structural equation modeling (SEM), measurement invariance testing, exploratory structural equation modeling (ESEM)</div>
+<div class="entry"><strong>Software:</strong> R, JASP (open-source)</div>
+<div class="entry"><strong>Open science:</strong> pre-registration, open data, open materials, reproducible workflows</div>
+<div class="entry"><strong>Languages:</strong> Arabic (native) · French (professional) · English (professional)</div>
+</div>
+
+<h2>Professional Affiliations</h2>
+<div class="card-box">
+<div class="entry"><strong>Ambassador for Africa, IAAP Division 15</strong> · since 2026</div>
+<div class="entry"><strong>Regular Member, ISQOLS</strong> · since 2026</div>
+<div class="entry"><strong>Algerian Ergonomics Association</strong> · since 2023</div>
+</div>
+
+</div>
+```

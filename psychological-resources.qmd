@@ -1,0 +1,16 @@
+---
+title: "Positive Psychological Resources"
+---
+
+## Articles
+
+**Mansouri, M.**, & Lorenz, T. (2026). It takes a community to hope: Development and validation of the HOPE-4 scale in an Arab-Islamic context. *Frontiers in Psychology, 17*, Article 1798552. <https://doi.org/10.3389/fpsyg.2026.1798552>
+
+**Mansouri, M.**, & Lorenz, T. (2025). Adaptation and validation of the Arabic version of the Revised Compound Psychological Capital Scale (CPC-12R). *Gruppe. Interaktion. Organisation.* <https://doi.org/10.1007/s11612-025-00814-3>
+
+Russo, A., **Mansouri, M.**, Santisi, G., & Zammitti, A. (2024). Psychological flexibility as a resource for preventing compulsive work and promoting well-being: A JD-R framework study. *International Journal of Organizational Analysis, 33*(12), 18–34. <https://doi.org/10.1108/IJOA-09-2024-4834>
+
+## Instruments
+
+- **HOPE-4 Scale**: [Published study](https://doi.org/10.3389/fpsyg.2026.1798552) | [Download (Word)](files/HOPE-4_Scale.docx)
+- **Revised Compound Psychological Capital Scale (CPC-12R)**: [Published study](https://doi.org/10.1007/s11612-025-00814-3) | [Download (Word)](files/CPC-12R_Arabic.docx)

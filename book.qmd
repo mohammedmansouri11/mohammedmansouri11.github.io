@@ -1,0 +1,13 @@
+---
+pagetitle: "Books"
+---
+
+::: {.page-wrap}
+
+# Books
+
+::: {.card-box}
+Mansouri, M., & Lorenz, T. (Forthcoming). *Meaningful Work Across Cultures: A Global Synthesis of Insights and Implications*. Springer. ISBN 978-3-032-37286-4. [Publisher page](https://link.springer.com/book/9783032372864)
+:::
+
+:::

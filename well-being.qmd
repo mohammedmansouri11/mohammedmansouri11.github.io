@@ -1,0 +1,19 @@
+---
+title: "Subjective Well-Being"
+---
+
+## Articles
+
+**Mansouri, M.**, Zammitti, A., Russo, A., & Magnano, P. (2026). Measuring life satisfaction across adulthood in Algeria: Psychometric validation and advanced analysis of the Satisfaction with Life Scale. *International Journal of Applied Positive Psychology, 11*, Article 75. <https://doi.org/10.1007/s41042-026-00335-4>
+
+**Mansouri, M.**, Zammitti, A., Russo, A., Valls-Figuera, R. G., & Magnano, P. (2025). Cross-cultural validation of the 9-item Temporal Satisfaction With Life Scale (TSWLS) among Algerian and Spanish emerging adults. *Psychological Studies*, 1–7. <https://doi.org/10.1007/s12646-025-00860-3>
+
+**Mansouri, M.** (2025). Psychometric validation and measurement invariance of the Flourishing Scale (FS) in the Algerian context. *Measurement Instruments for the Social Sciences, 7*, 1–14. <https://doi.org/10.5964/miss.15497>
+
+**Mansouri, M.** (2025). Subjective happiness, life satisfaction, and psychological flourishing in Algeria: A cross-sectional study. *International Journal of Applied Positive Psychology, 10*(3), 1–13. <https://doi.org/10.1007/s41042-025-00250-0>
+
+## Instruments
+
+- **Satisfaction with Life Scale (SWLS)**: [Published study](https://doi.org/10.1007/s41042-026-00335-4) | [Download (Word)](files/SWLS_Arabic.docx)
+- **Temporal Satisfaction With Life Scale (TSWLS)**: [Published study](https://doi.org/10.1007/s12646-025-00860-3) | [Download (Word)](files/TSWLS_9_Arabic.docx)
+- **Flourishing Scale (FS)**: [Published study](https://doi.org/10.5964/miss.15497)

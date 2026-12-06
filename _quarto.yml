@@ -1,0 +1,45 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - files/
+    - photo.jpg
+    - Mohammed_Mansouri_CV.pdf
+    - Mohammed_Mansouri_CV.docx
+  render:
+    - index.qmd
+    - about.qmd
+    - instruments.qmd
+    - publications.qmd
+    - book.qmd
+    - well-being.qmd
+    - psychological-resources.qmd
+    - meaningful-work.qmd
+    - career-development.qmd
+    - research-survey.qmd
+
+website:
+  title: "Mohammed Mansouri"
+  page-footer:
+    left: "© 2026 Mohammed Mansouri"
+    right: "Last updated: December 2026"
+  navbar:
+    right:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About Me
+      - href: instruments.qmd
+        text: Instruments
+      - href: publications.qmd
+        text: Publications
+      - href: book.qmd
+        text: Books
+      - href: research-survey.qmd
+        text: Research Survey
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
