@@ -1,30 +1,24 @@
 ---
-pagetitle: "Instruments"
+title: "Instruments"
 ---
 
-::: {.page-wrap}
+Each link leads to the published study on the instrument.
 
-# Instruments
+## Subjective Well-Being
 
-## Meaningful Work, Calling & Psychology of Working {#meaningful-work}
-
-### Calling & Meaningful Work Instruments
-
-- **Work and Meaning Inventory (WAMI)**: [Published study](https://doi.org/10.1007/s11482-026-10621-7) | [Download (Word)](files/WAMI_Arabic.docx)
-
-## Career Development & Adaptability {#career}
-
-- **Career Adaptability Scale (CAAS)**: [Published study](https://doi.org/10.1007/s10775-025-09765-z) | [Download (Word)](files/CAAS_Arabic.docx)
-
-## Well-Being & Quality of Life {#well-being}
-
-- **Satisfaction with Life Scale (SWLS)**: [Published study](https://doi.org/10.1007/s41042-026-00335-4) | [Download (Word)](files/SWLS_Arabic.docx)
-- **Temporal Satisfaction With Life Scale (TSWLS)**: [Published study](https://doi.org/10.1007/s12646-025-00860-3) | [Download (Word)](files/TSWLS_9_Arabic.docx)
+- **Satisfaction with Life Scale (SWLS)**: [Published study](https://doi.org/10.1007/s41042-026-00335-4)
+- **Temporal Satisfaction With Life Scale (TSWLS)**: [Published study](https://doi.org/10.1007/s12646-025-00860-3)
 - **Flourishing Scale (FS)**: [Published study](https://doi.org/10.5964/miss.15497)
 
-## Psychological Resources {#resources}
+## Positive Psychological Resources
 
-- **HOPE-4 Scale**: [Published study](https://doi.org/10.3389/fpsyg.2026.1798552) | [Download (Word)](files/HOPE-4_Scale.docx)
-- **Revised Compound Psychological Capital Scale (CPC-12R)**: [Published study](https://doi.org/10.1007/s11612-025-00814-3) | [Download (Word)](files/CPC-12R_Arabic.docx)
+- **HOPE-4 Scale**: [Published study](https://doi.org/10.3389/fpsyg.2026.1798552)
+- **Revised Compound Psychological Capital Scale (CPC-12R)**: [Published study](https://doi.org/10.1007/s11612-025-00814-3)
 
-:::
+## Meaningful Work
+
+- **Work and Meaning Inventory**: [Published study](https://doi.org/10.1007/s11482-026-10621-7)
+
+## Career Development
+
+- **Career Adaptability Scale (CAAS)**: [Published study](https://doi.org/10.1007/s10775-025-09765-z)
